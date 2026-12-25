@@ -1,0 +1,161 @@
+:root {
+    --app-button-primary: #123b67;
+    --app-button-primary-hover: #0b2f55;
+    --app-button-primary-soft: #edf4fa;
+    --app-button-neutral: #475569;
+    --app-button-neutral-hover: #334155;
+    --app-button-neutral-border: #cbd5e1;
+    --app-button-neutral-soft: #f8fafc;
+    --app-button-success: #087a5b;
+    --app-button-success-hover: #066247;
+    --app-button-success-soft: #ecf8f3;
+    --app-button-danger: #b42318;
+    --app-button-danger-hover: #8f1c13;
+    --app-button-danger-soft: #fff1f0;
+    --app-button-warning: #a15c07;
+    --app-button-warning-hover: #7c4605;
+    --app-button-warning-soft: #fff8e8;
+    --app-button-disabled: #94a3b8;
+    --app-button-focus: rgba(18, 59, 103, 0.24);
+}
+
+.btn,
+.k-button {
+    border-radius: 6px !important;
+    font-weight: 500 !important;
+    transition: color 150ms ease, background-color 150ms ease,
+        border-color 150ms ease, box-shadow 150ms ease !important;
+}
+
+.btn:focus-visible,
+.k-button:focus-visible {
+    outline: 0 !important;
+    box-shadow: 0 0 0 3px var(--app-button-focus) !important;
+}
+
+.btn-primary,
+.k-button-solid-primary {
+    color: #fff !important;
+    background-color: var(--app-button-primary) !important;
+    border-color: var(--app-button-primary) !important;
+}
+
+.btn-primary:hover,
+.k-button-solid-primary:hover {
+    color: #fff !important;
+    background-color: var(--app-button-primary-hover) !important;
+    border-color: var(--app-button-primary-hover) !important;
+}
+
+.btn-outline-primary {
+    color: var(--app-button-primary) !important;
+    background-color: #fff !important;
+    border-color: #8ba6bf !important;
+}
+
+.btn-outline-primary:hover {
+    color: var(--app-button-primary-hover) !important;
+    background-color: var(--app-button-primary-soft) !important;
+    border-color: var(--app-button-primary) !important;
+}
+
+.btn-secondary,
+.btn-outline-secondary,
+.btn-info,
+.btn-outline-info {
+    color: var(--app-button-neutral) !important;
+    background-color: #fff !important;
+    border-color: var(--app-button-neutral-border) !important;
+}
+
+.btn-secondary:hover,
+.btn-outline-secondary:hover,
+.btn-info:hover,
+.btn-outline-info:hover {
+    color: var(--app-button-neutral-hover) !important;
+    background-color: var(--app-button-neutral-soft) !important;
+    border-color: #94a3b8 !important;
+}
+
+.btn-success {
+    color: #fff !important;
+    background-color: var(--app-button-success) !important;
+    border-color: var(--app-button-success) !important;
+}
+
+.btn-success:hover {
+    color: #fff !important;
+    background-color: var(--app-button-success-hover) !important;
+    border-color: var(--app-button-success-hover) !important;
+}
+
+.btn-outline-success {
+    color: var(--app-button-success) !important;
+    background-color: #fff !important;
+    border-color: #64a991 !important;
+}
+
+.btn-outline-success:hover {
+    color: var(--app-button-success-hover) !important;
+    background-color: var(--app-button-success-soft) !important;
+    border-color: var(--app-button-success) !important;
+}
+
+.btn-danger {
+    color: #fff !important;
+    background-color: var(--app-button-danger) !important;
+    border-color: var(--app-button-danger) !important;
+}
+
+.btn-danger:hover {
+    color: #fff !important;
+    background-color: var(--app-button-danger-hover) !important;
+    border-color: var(--app-button-danger-hover) !important;
+}
+
+.btn-outline-danger {
+    color: var(--app-button-danger) !important;
+    background-color: #fff !important;
+    border-color: #d58b85 !important;
+}
+
+.btn-outline-danger:hover {
+    color: var(--app-button-danger-hover) !important;
+    background-color: var(--app-button-danger-soft) !important;
+    border-color: var(--app-button-danger) !important;
+}
+
+.btn-warning {
+    color: #fff !important;
+    background-color: var(--app-button-warning) !important;
+    border-color: var(--app-button-warning) !important;
+}
+
+.btn-warning:hover {
+    color: #fff !important;
+    background-color: var(--app-button-warning-hover) !important;
+    border-color: var(--app-button-warning-hover) !important;
+}
+
+.btn-outline-warning {
+    color: var(--app-button-warning) !important;
+    background-color: #fff !important;
+    border-color: #d0a15f !important;
+}
+
+.btn-outline-warning:hover {
+    color: var(--app-button-warning-hover) !important;
+    background-color: var(--app-button-warning-soft) !important;
+    border-color: var(--app-button-warning) !important;
+}
+
+.btn:disabled,
+.btn.disabled,
+.k-button:disabled,
+.k-button.k-disabled {
+    color: var(--app-button-disabled) !important;
+    background-color: #f1f5f9 !important;
+    border-color: #e2e8f0 !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+}

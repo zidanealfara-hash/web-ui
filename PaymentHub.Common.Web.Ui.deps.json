@@ -1,0 +1,2305 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PaymentHub.Common.Web.Ui/1.0.0": {
+        "dependencies": {
+          "Blazored.FluentValidation": "2.2.0",
+          "ClosedXML": "0.105.0",
+          "CsvHelper": "33.1.0",
+          "ExcelDataReader": "3.8.0",
+          "ExcelDataReader.DataSet": "3.8.0",
+          "FluentValidation": "12.0.0",
+          "FluentValidation.DependencyInjectionExtensions": "12.0.0",
+          "Microsoft.AspNetCore.Authentication.JwtBearer": "8.0.18",
+          "PaymentHub.Common.Web.Ui.Model": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Rtgs.Model": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Rtgs.Service": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Service": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Utility": "1.0.0",
+          "Serilog.AspNetCore": "8.0.3",
+          "Serilog.Settings.Configuration": "9.0.0",
+          "Serilog.Sinks.Console": "6.0.0",
+          "Serilog.Sinks.Debug": "3.0.0",
+          "Serilog.Sinks.File": "6.0.0",
+          "ServiceStack.Blazor": "8.8.0",
+          "Telerik.DataSource": "4.0.0",
+          "Telerik.Documents.AIConnector": "2026.2.519",
+          "Telerik.Documents.CMapUtils": "2026.2.519",
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Documents.DrawingML": "2026.2.519",
+          "Telerik.Documents.Fixed": "2026.2.519",
+          "Telerik.Documents.Fixed.FormatProviders.Image.Skia": "2026.2.519",
+          "Telerik.Documents.Fixed.FormatProviders.Ocr": "2026.2.519",
+          "Telerik.Documents.Flow": "2026.2.519",
+          "Telerik.Documents.Flow.FormatProviders.Doc": "2026.2.519",
+          "Telerik.Documents.Flow.FormatProviders.Pdf": "2026.2.519",
+          "Telerik.Documents.ImageUtils": "2026.2.519",
+          "Telerik.Documents.Spreadsheet.FormatProviders.OpenXml": "2026.2.519",
+          "Telerik.Documents.Spreadsheet.FormatProviders.Pdf": "2026.2.519",
+          "Telerik.Documents.Spreadsheet.FormatProviders.Xls": "2026.2.519",
+          "Telerik.Documents.SpreadsheetStreaming": "2026.2.519",
+          "Telerik.Documents.TesseractOcr": "2026.2.519",
+          "Telerik.Licensing": "1.8.2",
+          "Telerik.Pivot.Core": "0.1.4",
+          "Telerik.Pivot.DataProviders.Xmla": "0.1.4",
+          "Telerik.Recurrence": "0.2.5",
+          "Telerik.UI.for.Blazor": "9.0.0",
+          "Telerik.Zip": "2026.2.519",
+          "iTextSharp": "5.5.13.4",
+          "itext.bouncy-castle-adapter": "9.3.0"
+        },
+        "runtime": {
+          "PaymentHub.Common.Web.Ui.dll": {}
+        }
+      },
+      "Blazored.FluentValidation/2.2.0": {
+        "dependencies": {
+          "FluentValidation": "12.0.0",
+          "Microsoft.AspNetCore.Components.Web": "8.0.14"
+        },
+        "runtime": {
+          "lib/net8.0/Blazored.FluentValidation.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BouncyCastle.Cryptography/2.6.2": {
+        "runtime": {
+          "lib/net6.0/BouncyCastle.Cryptography.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.6.2.46322"
+          }
+        }
+      },
+      "ClosedXML/0.105.0": {
+        "dependencies": {
+          "ClosedXML.Parser": "2.0.0",
+          "DocumentFormat.OpenXml": "3.1.1",
+          "ExcelNumberFormat": "1.1.0",
+          "RBush.Signed": "4.0.0",
+          "SixLabors.Fonts": "1.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/ClosedXML.dll": {
+            "assemblyVersion": "0.105.0.0",
+            "fileVersion": "0.105.0.0"
+          }
+        }
+      },
+      "ClosedXML.Parser/2.0.0": {
+        "runtime": {
+          "lib/netstandard2.1/ClosedXML.Parser.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "CsvHelper/33.1.0": {
+        "runtime": {
+          "lib/net8.0/CsvHelper.dll": {
+            "assemblyVersion": "33.0.0.0",
+            "fileVersion": "33.1.0.26"
+          }
+        }
+      },
+      "DocumentFormat.OpenXml/3.1.1": {
+        "dependencies": {
+          "DocumentFormat.OpenXml.Framework": "3.1.1"
+        },
+        "runtime": {
+          "lib/net8.0/DocumentFormat.OpenXml.dll": {
+            "assemblyVersion": "3.1.1.0",
+            "fileVersion": "3.1.1.0"
+          }
+        }
+      },
+      "DocumentFormat.OpenXml.Framework/3.1.1": {
+        "dependencies": {
+          "System.IO.Packaging": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/DocumentFormat.OpenXml.Framework.dll": {
+            "assemblyVersion": "3.1.1.0",
+            "fileVersion": "3.1.1.0"
+          }
+        }
+      },
+      "ExcelDataReader/3.8.0": {
+        "runtime": {
+          "lib/net8.0/ExcelDataReader.dll": {
+            "assemblyVersion": "3.8.0.0",
+            "fileVersion": "3.8.0.0"
+          }
+        }
+      },
+      "ExcelDataReader.DataSet/3.8.0": {
+        "dependencies": {
+          "ExcelDataReader": "3.8.0"
+        },
+        "runtime": {
+          "lib/net8.0/ExcelDataReader.DataSet.dll": {
+            "assemblyVersion": "3.8.0.0",
+            "fileVersion": "3.8.0.0"
+          }
+        }
+      },
+      "ExcelNumberFormat/1.1.0": {
+        "runtime": {
+          "lib/netstandard2.0/ExcelNumberFormat.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.0.0"
+          }
+        }
+      },
+      "FluentValidation/12.0.0": {
+        "runtime": {
+          "lib/net8.0/FluentValidation.dll": {
+            "assemblyVersion": "12.0.0.0",
+            "fileVersion": "12.0.0.0"
+          }
+        }
+      },
+      "FluentValidation.DependencyInjectionExtensions/12.0.0": {
+        "dependencies": {
+          "FluentValidation": "12.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/FluentValidation.DependencyInjectionExtensions.dll": {
+            "assemblyVersion": "12.0.0.0",
+            "fileVersion": "12.0.0.0"
+          }
+        }
+      },
+      "itext/9.3.0": {
+        "dependencies": {
+          "Microsoft.DotNet.PlatformAbstractions": "1.1.0",
+          "Microsoft.Extensions.DependencyModel": "9.0.0",
+          "Microsoft.Extensions.Logging": "8.0.1",
+          "itext.commons": "9.3.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/itext.barcodes.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          },
+          "lib/netstandard2.0/itext.bouncy-castle-connector.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          },
+          "lib/netstandard2.0/itext.forms.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          },
+          "lib/netstandard2.0/itext.io.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          },
+          "lib/netstandard2.0/itext.kernel.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          },
+          "lib/netstandard2.0/itext.layout.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          },
+          "lib/netstandard2.0/itext.pdfa.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          },
+          "lib/netstandard2.0/itext.pdfua.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          },
+          "lib/netstandard2.0/itext.sign.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          },
+          "lib/netstandard2.0/itext.styledxmlparser.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          },
+          "lib/netstandard2.0/itext.svg.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          }
+        }
+      },
+      "itext.bouncy-castle-adapter/9.3.0": {
+        "dependencies": {
+          "BouncyCastle.Cryptography": "2.6.2",
+          "itext.commons": "9.3.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/itext.bouncy-castle-adapter.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          }
+        }
+      },
+      "itext.commons/9.3.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "8.0.1",
+          "System.Text.Json": "10.0.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/itext.commons.dll": {
+            "assemblyVersion": "9.3.0.0",
+            "fileVersion": "9.3.0.0"
+          }
+        }
+      },
+      "iTextSharp/5.5.13.4": {
+        "dependencies": {
+          "BouncyCastle.Cryptography": "2.6.2"
+        },
+        "runtime": {
+          "lib/net461/itextsharp.dll": {
+            "assemblyVersion": "5.5.13.4",
+            "fileVersion": "5.5.13.4"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Authentication.JwtBearer/8.0.18": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Protocols.OpenIdConnect": "7.1.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll": {
+            "assemblyVersion": "8.0.18.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Authorization/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Metadata": "8.0.18",
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
+          "Microsoft.Extensions.Options": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Authorization.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Authorization": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.Authorization/8.0.11": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Authorization": "8.0.18",
+          "Microsoft.AspNetCore.Components": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.Authorization.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1124.52116"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.Forms/8.0.14": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.Forms.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1425.11221"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.Web/8.0.14": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "8.0.18",
+          "Microsoft.AspNetCore.Components.Forms": "8.0.14",
+          "Microsoft.Extensions.DependencyInjection": "8.0.1",
+          "Microsoft.Extensions.Primitives": "9.0.0",
+          "Microsoft.JSInterop": "8.0.18",
+          "System.IO.Pipelines": "10.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.Web.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1425.11221"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.WebAssembly/8.0.11": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "8.0.14",
+          "Microsoft.Extensions.Configuration.Binder": "9.0.0",
+          "Microsoft.Extensions.Configuration.Json": "8.0.1",
+          "Microsoft.Extensions.Logging": "8.0.1",
+          "Microsoft.JSInterop.WebAssembly": "8.0.11"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.WebAssembly.dll": {
+            "assemblyVersion": "8.0.11.0",
+            "fileVersion": "8.0.1124.52116"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Cryptography.Internal/8.0.18": {
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Cryptography.Internal.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Cryptography.KeyDerivation/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Cryptography.Internal": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Metadata/8.0.18": {
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Metadata.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.Bcl.Cryptography/9.0.9": {
+        "dependencies": {
+          "System.Formats.Asn1": "9.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Bcl.Cryptography.dll": {
+            "assemblyVersion": "9.0.0.9",
+            "fileVersion": "9.0.925.41916"
+          }
+        }
+      },
+      "Microsoft.DotNet.PlatformAbstractions/1.1.0": {
+        "runtime": {
+          "lib/netstandard1.3/Microsoft.DotNet.PlatformAbstractions.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.0.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.AI.Abstractions/10.2.0": {
+        "dependencies": {
+          "System.Text.Json": "10.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.AI.Abstractions.dll": {
+            "assemblyVersion": "10.2.0.0",
+            "fileVersion": "10.200.26.6302"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Abstractions/9.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "9.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.24.52809"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/9.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.24.52809"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.FileExtensions/8.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.0",
+          "Microsoft.Extensions.Primitives": "9.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.724.31311"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Json/8.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.0",
+          "Microsoft.Extensions.Configuration.FileExtensions": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Configuration.Json.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/8.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyModel/9.0.0": {
+        "dependencies": {
+          "System.Text.Encodings.Web": "10.0.2",
+          "System.Text.Json": "10.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyModel.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.24.52809"
+          }
+        }
+      },
+      "Microsoft.Extensions.Identity.Core/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Cryptography.KeyDerivation": "8.0.18",
+          "Microsoft.Extensions.Logging": "8.0.1",
+          "Microsoft.Extensions.Options": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Identity.Core.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging/8.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "8.0.1",
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
+          "Microsoft.Extensions.Options": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/8.0.3": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1325.6609"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options/8.0.2": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
+          "Microsoft.Extensions.Primitives": "9.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Options.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.224.6711"
+          }
+        }
+      },
+      "Microsoft.Extensions.Primitives/9.0.0": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Primitives.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.24.52809"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Abstractions/8.12.1": {
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Abstractions.dll": {
+            "assemblyVersion": "8.12.1.0",
+            "fileVersion": "8.12.1.60617"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.JsonWebTokens/8.12.1": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Tokens": "8.12.1"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll": {
+            "assemblyVersion": "8.12.1.0",
+            "fileVersion": "8.12.1.60617"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Logging/8.12.1": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Abstractions": "8.12.1"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Logging.dll": {
+            "assemblyVersion": "8.12.1.0",
+            "fileVersion": "8.12.1.60617"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Protocols/7.1.2": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Logging": "8.12.1",
+          "Microsoft.IdentityModel.Tokens": "8.12.1"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Protocols.dll": {
+            "assemblyVersion": "7.1.2.0",
+            "fileVersion": "7.1.2.41121"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Protocols.OpenIdConnect/7.1.2": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Protocols": "7.1.2",
+          "System.IdentityModel.Tokens.Jwt": "8.12.1"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll": {
+            "assemblyVersion": "7.1.2.0",
+            "fileVersion": "7.1.2.41121"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Tokens/8.12.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
+          "Microsoft.IdentityModel.Logging": "8.12.1"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Tokens.dll": {
+            "assemblyVersion": "8.12.1.0",
+            "fileVersion": "8.12.1.60617"
+          }
+        }
+      },
+      "Microsoft.JSInterop/8.0.18": {
+        "runtime": {
+          "lib/net8.0/Microsoft.JSInterop.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.JSInterop.WebAssembly/8.0.11": {
+        "dependencies": {
+          "Microsoft.JSInterop": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.JSInterop.WebAssembly.dll": {
+            "assemblyVersion": "8.0.11.0",
+            "fileVersion": "8.0.1124.52116"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.3": {
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "assemblyVersion": "13.0.0.0",
+            "fileVersion": "13.0.3.27908"
+          }
+        }
+      },
+      "Pipelines.Sockets.Unofficial/2.2.8": {
+        "dependencies": {
+          "System.IO.Pipelines": "10.0.2"
+        },
+        "runtime": {
+          "lib/net5.0/Pipelines.Sockets.Unofficial.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "2.2.8.1080"
+          }
+        }
+      },
+      "RBush.Signed/4.0.0": {
+        "runtime": {
+          "lib/net8.0/RBush.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "Serilog/4.2.0": {
+        "runtime": {
+          "lib/net8.0/Serilog.dll": {
+            "assemblyVersion": "4.2.0.0",
+            "fileVersion": "4.2.0.0"
+          }
+        }
+      },
+      "Serilog.AspNetCore/8.0.3": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "8.0.1",
+          "Serilog": "4.2.0",
+          "Serilog.Extensions.Hosting": "8.0.0",
+          "Serilog.Formatting.Compact": "2.0.0",
+          "Serilog.Settings.Configuration": "9.0.0",
+          "Serilog.Sinks.Console": "6.0.0",
+          "Serilog.Sinks.Debug": "3.0.0",
+          "Serilog.Sinks.File": "6.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.AspNetCore.dll": {
+            "assemblyVersion": "8.0.3.0",
+            "fileVersion": "8.0.3.0"
+          }
+        }
+      },
+      "Serilog.Extensions.Hosting/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
+          "Serilog": "4.2.0",
+          "Serilog.Extensions.Logging": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Extensions.Hosting.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "8.0.0.0"
+          }
+        }
+      },
+      "Serilog.Extensions.Logging/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "8.0.1",
+          "Serilog": "4.2.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Extensions.Logging.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "8.0.0.0"
+          }
+        }
+      },
+      "Serilog.Formatting.Compact/2.0.0": {
+        "dependencies": {
+          "Serilog": "4.2.0"
+        },
+        "runtime": {
+          "lib/net7.0/Serilog.Formatting.Compact.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "Serilog.Settings.Configuration/9.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Binder": "9.0.0",
+          "Microsoft.Extensions.DependencyModel": "9.0.0",
+          "Serilog": "4.2.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Settings.Configuration.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.0.0"
+          }
+        }
+      },
+      "Serilog.Sinks.Console/6.0.0": {
+        "dependencies": {
+          "Serilog": "4.2.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Sinks.Console.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.0.0"
+          }
+        }
+      },
+      "Serilog.Sinks.Debug/3.0.0": {
+        "dependencies": {
+          "Serilog": "4.2.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Sinks.Debug.dll": {
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.0.0"
+          }
+        }
+      },
+      "Serilog.Sinks.File/6.0.0": {
+        "dependencies": {
+          "Serilog": "4.2.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Sinks.File.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.0.0"
+          }
+        }
+      },
+      "ServiceStack.Blazor/8.8.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Authorization": "8.0.11",
+          "Microsoft.AspNetCore.Components.WebAssembly": "8.0.11",
+          "ServiceStack.Client": "8.8.0"
+        },
+        "runtime": {
+          "lib/net8.0/ServiceStack.Blazor.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "8.8.0.0"
+          }
+        }
+      },
+      "ServiceStack.Client/8.8.0": {
+        "dependencies": {
+          "ServiceStack.Interfaces": "8.8.0",
+          "ServiceStack.Text": "8.8.0"
+        },
+        "runtime": {
+          "lib/net8.0/ServiceStack.Client.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "8.8.0.0"
+          }
+        }
+      },
+      "ServiceStack.Interfaces/8.8.0": {
+        "runtime": {
+          "lib/net8.0/ServiceStack.Interfaces.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "8.8.0.0"
+          }
+        }
+      },
+      "ServiceStack.Text/8.8.0": {
+        "runtime": {
+          "lib/net8.0/ServiceStack.Text.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "8.8.0.0"
+          }
+        }
+      },
+      "SharpToken/2.0.4": {
+        "runtime": {
+          "lib/net8.0/SharpToken.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SixLabors.Fonts/1.0.0": {
+        "runtime": {
+          "lib/netcoreapp3.1/SixLabors.Fonts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp/3.119.1": {
+        "dependencies": {
+          "SkiaSharp.NativeAssets.Win32": "3.119.1",
+          "SkiaSharp.NativeAssets.macOS": "3.119.1"
+        },
+        "runtime": {
+          "lib/net8.0/SkiaSharp.dll": {
+            "assemblyVersion": "3.119.0.0",
+            "fileVersion": "3.119.1.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.macOS/3.119.1": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libSkiaSharp.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Win32/3.119.1": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/libSkiaSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "StackExchange.Redis/2.9.32": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
+          "Pipelines.Sockets.Unofficial": "2.2.8"
+        },
+        "runtime": {
+          "lib/net8.0/StackExchange.Redis.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.9.32.54708"
+          }
+        }
+      },
+      "System.Formats.Asn1/9.0.9": {
+        "runtime": {
+          "lib/net8.0/System.Formats.Asn1.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.925.41916"
+          }
+        }
+      },
+      "System.IdentityModel.Tokens.Jwt/8.12.1": {
+        "dependencies": {
+          "Microsoft.IdentityModel.JsonWebTokens": "8.12.1",
+          "Microsoft.IdentityModel.Tokens": "8.12.1"
+        },
+        "runtime": {
+          "lib/net8.0/System.IdentityModel.Tokens.Jwt.dll": {
+            "assemblyVersion": "8.12.1.0",
+            "fileVersion": "8.12.1.60617"
+          }
+        }
+      },
+      "System.IO.Packaging/8.0.1": {
+        "runtime": {
+          "lib/net8.0/System.IO.Packaging.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "System.IO.Pipelines/10.0.2": {
+        "runtime": {
+          "lib/net8.0/System.IO.Pipelines.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      },
+      "System.Security.Cryptography.Pkcs/9.0.9": {
+        "dependencies": {
+          "Microsoft.Bcl.Cryptography": "9.0.9",
+          "System.Formats.Asn1": "9.0.9"
+        },
+        "runtime": {
+          "lib/net8.0/System.Security.Cryptography.Pkcs.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.925.41916"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.925.41916"
+          }
+        }
+      },
+      "System.Text.Encodings.Web/10.0.2": {
+        "runtime": {
+          "lib/net8.0/System.Text.Encodings.Web.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll": {
+            "rid": "browser",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      },
+      "System.Text.Json/10.0.2": {
+        "dependencies": {
+          "System.IO.Pipelines": "10.0.2",
+          "System.Text.Encodings.Web": "10.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/System.Text.Json.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.225.61305"
+          }
+        }
+      },
+      "Telerik.DataSource/4.0.0": {
+        "dependencies": {
+          "System.Text.Encodings.Web": "10.0.2",
+          "System.Text.Json": "10.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Telerik.DataSource.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "Telerik.Documents.AI.Core/2026.2.519": {
+        "dependencies": {
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.AI.Core.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.AI.RAG/2026.2.519": {
+        "dependencies": {
+          "SharpToken": "2.0.4",
+          "Telerik.Documents.AI.Core": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.AI.RAG.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.AIConnector/2026.2.519": {
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "10.2.0",
+          "SharpToken": "2.0.4",
+          "Telerik.Documents.AI.RAG": "2026.2.519",
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.AIConnector.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.CMapUtils/2026.2.519": {
+        "dependencies": {
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Documents.Fixed": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.CMapUtils.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Core/2026.2.519": {
+        "dependencies": {
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Core.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.DrawingML/2026.2.519": {
+        "dependencies": {
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.DrawingML.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Fixed/2026.2.519": {
+        "dependencies": {
+          "System.Security.Cryptography.Pkcs": "9.0.9",
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Fixed.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Fixed.FormatProviders.Image.Skia/2026.2.519": {
+        "dependencies": {
+          "SkiaSharp": "3.119.1",
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Documents.Fixed": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Fixed.FormatProviders.Image.Skia.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Fixed.FormatProviders.Ocr/2026.2.519": {
+        "dependencies": {
+          "SkiaSharp": "3.119.1",
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Documents.Fixed": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Fixed.FormatProviders.Ocr.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Flow/2026.2.519": {
+        "dependencies": {
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Documents.DrawingML": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Flow.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Flow.FormatProviders.Doc/2026.2.519": {
+        "dependencies": {
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Documents.Flow": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Flow.FormatProviders.Doc.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Flow.FormatProviders.Pdf/2026.2.519": {
+        "dependencies": {
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Documents.Fixed": "2026.2.519",
+          "Telerik.Documents.Flow": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Flow.FormatProviders.Pdf.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.ImageUtils/2026.2.519": {
+        "dependencies": {
+          "SkiaSharp": "3.119.1",
+          "Telerik.Documents.Fixed": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.ImageUtils.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Spreadsheet/2026.2.519": {
+        "dependencies": {
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Spreadsheet.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Spreadsheet.FormatProviders.OpenXml/2026.2.519": {
+        "dependencies": {
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Documents.Spreadsheet": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Spreadsheet.FormatProviders.OpenXml.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Spreadsheet.FormatProviders.Pdf/2026.2.519": {
+        "dependencies": {
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Documents.Fixed": "2026.2.519",
+          "Telerik.Documents.Spreadsheet": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Spreadsheet.FormatProviders.Pdf.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.Spreadsheet.FormatProviders.Xls/2026.2.519": {
+        "dependencies": {
+          "Telerik.Documents.Spreadsheet": "2026.2.519",
+          "Telerik.Documents.Spreadsheet.FormatProviders.OpenXml": "2026.2.519",
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.Spreadsheet.FormatProviders.Xls.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.SpreadsheetStreaming/2026.2.519": {
+        "dependencies": {
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.SpreadsheetStreaming.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "Telerik.Documents.TesseractOcr/2026.2.519": {
+        "dependencies": {
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.TesseractOcr.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win-x64/native/leptonica-1.82.0.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/tesseract50.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/leptonica-1.82.0.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/tesseract50.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Telerik.FontIcons/4.3.0": {
+        "runtime": {
+          "lib/netstandard2.0/Telerik.FontIcons.dll": {
+            "assemblyVersion": "4.3.0.0",
+            "fileVersion": "4.3.0.0"
+          }
+        }
+      },
+      "Telerik.Licensing/1.8.2": {
+        "runtime": {
+          "lib/net8.0/Telerik.Licensing.Runtime.dll": {
+            "assemblyVersion": "1.8.2.0",
+            "fileVersion": "1.8.2.0"
+          }
+        }
+      },
+      "Telerik.Pivot.Core/0.1.4": {
+        "runtime": {
+          "lib/netstandard2.1/Telerik.Pivot.Core.dll": {
+            "assemblyVersion": "0.1.4.0",
+            "fileVersion": "0.1.4.0"
+          }
+        }
+      },
+      "Telerik.Pivot.DataProviders.Xmla/0.1.4": {
+        "dependencies": {
+          "Telerik.Pivot.Core": "0.1.4"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Telerik.Pivot.DataProviders.Xmla.dll": {
+            "assemblyVersion": "0.1.4.0",
+            "fileVersion": "0.1.4.0"
+          }
+        }
+      },
+      "Telerik.Recurrence/0.2.5": {
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Recurrence.dll": {
+            "assemblyVersion": "0.2.5.0",
+            "fileVersion": "0.2.5.0"
+          }
+        }
+      },
+      "Telerik.SvgIcons/4.3.0": {
+        "runtime": {
+          "lib/netstandard2.0/Telerik.SvgIcons.dll": {
+            "assemblyVersion": "4.3.0.0",
+            "fileVersion": "4.3.0.0"
+          }
+        }
+      },
+      "Telerik.UI.for.Blazor/9.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "8.0.14",
+          "Microsoft.Extensions.AI.Abstractions": "10.2.0",
+          "Telerik.DataSource": "4.0.0",
+          "Telerik.Documents.Spreadsheet": "2026.2.519",
+          "Telerik.Documents.Spreadsheet.FormatProviders.Pdf": "2026.2.519",
+          "Telerik.Documents.SpreadsheetStreaming": "2026.2.519",
+          "Telerik.FontIcons": "4.3.0",
+          "Telerik.Licensing": "1.8.2",
+          "Telerik.Pivot.Core": "0.1.4",
+          "Telerik.Pivot.DataProviders.Xmla": "0.1.4",
+          "Telerik.Recurrence": "0.2.5",
+          "Telerik.SvgIcons": "4.3.0",
+          "Telerik.Zip": "2026.2.519"
+        },
+        "runtime": {
+          "lib/net8.0/Telerik.Blazor.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.0.0"
+          }
+        }
+      },
+      "Telerik.Zip/2026.2.519": {
+        "dependencies": {
+          "Telerik.Licensing": "1.8.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Zip.dll": {
+            "assemblyVersion": "2026.2.519.20",
+            "fileVersion": "2026.2.519.20"
+          }
+        }
+      },
+      "PaymentHub.Common.Library/1.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Authentication.JwtBearer": "8.0.18",
+          "Microsoft.Extensions.Identity.Core": "8.0.18",
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
+          "Microsoft.IdentityModel.Tokens": "8.12.1",
+          "StackExchange.Redis": "2.9.32",
+          "System.IdentityModel.Tokens.Jwt": "8.12.1"
+        },
+        "runtime": {
+          "PaymentHub.Common.Library.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PaymentHub.Common.Library.Model/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.0",
+          "PaymentHub.Common.Library.Rtgs": "1.0.0"
+        },
+        "runtime": {
+          "PaymentHub.Common.Library.Model.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PaymentHub.Common.Library.Rtgs/1.0.0": {
+        "dependencies": {
+          "SwiftNet": "1.0.0"
+        },
+        "runtime": {
+          "PaymentHub.Common.Library.Rtgs.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PaymentHub.Common.Library.Rtgs.Model/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.0",
+          "Newtonsoft.Json": "13.0.3",
+          "PaymentHub.Common.Library": "1.0.0",
+          "PaymentHub.Common.Library.Rtgs": "1.0.0",
+          "PaymentHub.Common.Microservice.Rtgs.Model": "1.0.0",
+          "SwiftNet": "1.0.0"
+        },
+        "runtime": {
+          "PaymentHub.Common.Library.Rtgs.Model.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PaymentHub.Common.Microservice.Rtgs.Model/1.0.0": {
+        "dependencies": {
+          "PaymentHub.Common.Library": "1.0.0",
+          "PaymentHub.Common.Library.Rtgs": "1.0.0"
+        },
+        "runtime": {
+          "PaymentHub.Common.Microservice.Rtgs.Model.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PaymentHub.Common.Web.Ui.Base/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
+          "PaymentHub.Common.Library": "1.0.0",
+          "PaymentHub.Common.Library.Model": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Model": "1.0.0"
+        },
+        "runtime": {
+          "PaymentHub.Common.Web.Ui.Base.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PaymentHub.Common.Web.Ui.Model/1.0.0": {
+        "dependencies": {
+          "PaymentHub.Common.Library": "1.0.0"
+        },
+        "runtime": {
+          "PaymentHub.Common.Web.Ui.Model.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PaymentHub.Common.Web.Ui.Rtgs.Model/1.0.0": {
+        "dependencies": {
+          "PaymentHub.Common.Library": "1.0.0",
+          "PaymentHub.Common.Library.Rtgs": "1.0.0"
+        },
+        "runtime": {
+          "PaymentHub.Common.Web.Ui.Rtgs.Model.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PaymentHub.Common.Web.Ui.Rtgs.Service/1.0.0": {
+        "dependencies": {
+          "Newtonsoft.Json": "13.0.3",
+          "PaymentHub.Common.Library.Rtgs.Model": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Base": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Model": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Rtgs.Model": "1.0.0",
+          "Telerik.Documents.SpreadsheetStreaming": "2026.2.519",
+          "itext": "9.3.0",
+          "itext.bouncy-castle-adapter": "9.3.0"
+        },
+        "runtime": {
+          "PaymentHub.Common.Web.Ui.Rtgs.Service.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PaymentHub.Common.Web.Ui.Service/1.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "8.0.18",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.0",
+          "Microsoft.JSInterop": "8.0.18",
+          "Newtonsoft.Json": "13.0.3",
+          "PaymentHub.Common.Library": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Base": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Model": "1.0.0",
+          "PaymentHub.Common.Web.Ui.Rtgs.Service": "1.0.0"
+        },
+        "runtime": {
+          "PaymentHub.Common.Web.Ui.Service.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "PaymentHub.Common.Web.Ui.Utility/1.0.0": {
+        "dependencies": {
+          "ClosedXML": "0.105.0",
+          "Microsoft.AspNetCore.Components": "8.0.18",
+          "Microsoft.JSInterop": "8.0.18",
+          "Telerik.DataSource": "4.0.0",
+          "Telerik.Documents.Core": "2026.2.519",
+          "Telerik.Documents.Fixed": "2026.2.519",
+          "Telerik.Documents.Spreadsheet": "2026.2.519",
+          "Telerik.Documents.Spreadsheet.FormatProviders.OpenXml": "2026.2.519",
+          "Telerik.Documents.Spreadsheet.FormatProviders.Pdf": "2026.2.519",
+          "Telerik.Documents.Spreadsheet.FormatProviders.Xls": "2026.2.519",
+          "Telerik.Zip": "2026.2.519"
+        },
+        "runtime": {
+          "PaymentHub.Common.Web.Ui.Utility.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SwiftNet/1.0.0": {
+        "runtime": {
+          "SwiftNet.dll": {
+            "assemblyVersion": "1.2.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PaymentHub.Common.Web.Ui/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Blazored.FluentValidation/2.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lBSHW7faCJqwn7KtZt6vqHSiyGvTL5McpS4sQUW3RLu2R5eMmf4oolFeufZfcAB8TV8iI+/PYouz7sn773E8Og==",
+      "path": "blazored.fluentvalidation/2.2.0",
+      "hashPath": "blazored.fluentvalidation.2.2.0.nupkg.sha512"
+    },
+    "BouncyCastle.Cryptography/2.6.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7oWOcvnntmMKNzDLsdxAYqApt+AjpRpP2CShjMfIa3umZ42UQMvH0tl1qAliYPNYO6vTdcGMqnRrCPmsfzTI1w==",
+      "path": "bouncycastle.cryptography/2.6.2",
+      "hashPath": "bouncycastle.cryptography.2.6.2.nupkg.sha512"
+    },
+    "ClosedXML/0.105.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-U0hAdnYyPvF7TqHMFloxrS7pmozab79tFFF4c/bgPtqeelUs7ILpUd3r3c7C0a/DXsUZb3k1n4Pf7Q2LMyMQOg==",
+      "path": "closedxml/0.105.0",
+      "hashPath": "closedxml.0.105.0.nupkg.sha512"
+    },
+    "ClosedXML.Parser/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ngTqjYreDYNytG1W5d3ewHsw0ukmmrgV7EKnS4/40rXoYZGt07jrBvo+N+GxT49rcageUMUiprV0jYT4nwVBHQ==",
+      "path": "closedxml.parser/2.0.0",
+      "hashPath": "closedxml.parser.2.0.0.nupkg.sha512"
+    },
+    "CsvHelper/33.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kqfTOZGrn7NarNeXgjh86JcpTHUoeQDMB8t9NVa/ZtlSYiV1rxfRnQ49WaJsob4AiGrbK0XDzpyKkBwai4F8eg==",
+      "path": "csvhelper/33.1.0",
+      "hashPath": "csvhelper.33.1.0.nupkg.sha512"
+    },
+    "DocumentFormat.OpenXml/3.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2z9QBzeTLNNKWM9SaOSDMegfQk/7hDuElOsmF77pKZMkFRP/GHA/W/4yOAQD9kn15N/FsFxHn3QVYkatuZghiA==",
+      "path": "documentformat.openxml/3.1.1",
+      "hashPath": "documentformat.openxml.3.1.1.nupkg.sha512"
+    },
+    "DocumentFormat.OpenXml.Framework/3.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6APEp/ElZV58S/4v8mf4Ke3ONEDORs64MqdD64Z7wWpcHANB9oovQsGIwtqjnKihulOj7T0a6IxHIHOfMqKOng==",
+      "path": "documentformat.openxml.framework/3.1.1",
+      "hashPath": "documentformat.openxml.framework.3.1.1.nupkg.sha512"
+    },
+    "ExcelDataReader/3.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kbUsldc5Fn9IKgzL2nr4VvN/mKqPqn8zGXUZpA7uL6svCA4psF+qMK519EhMvderpU4pAJoqk9DWpiSIkiZtXA==",
+      "path": "exceldatareader/3.8.0",
+      "hashPath": "exceldatareader.3.8.0.nupkg.sha512"
+    },
+    "ExcelDataReader.DataSet/3.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+eQg5oinHir7ayE/rF4dedvy8J6FBDG8RDyKFQsS/VZG9ygrnNgW6U8JSlrfGfe3DxYgbVoVwYV9Hbk63JQJFQ==",
+      "path": "exceldatareader.dataset/3.8.0",
+      "hashPath": "exceldatareader.dataset.3.8.0.nupkg.sha512"
+    },
+    "ExcelNumberFormat/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-R3BVHPs9O+RkExbZYTGT0+9HLbi8ZrNij1Yziyw6znd3J7P3uoIR07uwTLGOogtz1p6+0sna66eBoXu7tBiVQA==",
+      "path": "excelnumberformat/1.1.0",
+      "hashPath": "excelnumberformat.1.1.0.nupkg.sha512"
+    },
+    "FluentValidation/12.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8NVLxtMUXynRHJIX3Hn1ACovaqZIJASufXIIFkD0EUbcd5PmMsL1xUD5h548gCezJ5BzlITaR9CAMrGe29aWpA==",
+      "path": "fluentvalidation/12.0.0",
+      "hashPath": "fluentvalidation.12.0.0.nupkg.sha512"
+    },
+    "FluentValidation.DependencyInjectionExtensions/12.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-B28fBRL1UjhGsBC8fwV6YBZosh+SiU1FxdD7l7p5dGPgRlVI7UnM+Lgzmg+unZtV1Zxzpaw96UY2MYfMaAd8cg==",
+      "path": "fluentvalidation.dependencyinjectionextensions/12.0.0",
+      "hashPath": "fluentvalidation.dependencyinjectionextensions.12.0.0.nupkg.sha512"
+    },
+    "itext/9.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VFfpdCRnntNzaEp154l5UxHs/Gbg9JKBjUAEf3zuEH+4QBz3FzyyygImt93Ul5nmTdTPoQ5hjUiG/K3heacbyg==",
+      "path": "itext/9.3.0",
+      "hashPath": "itext.9.3.0.nupkg.sha512"
+    },
+    "itext.bouncy-castle-adapter/9.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-C7q8wbwDyc2npzKBRF46KnueJON6in3QEdPlsz7VvXDqClRF1C0VfE6HwVCpJJ5Q5qADNSYNbtXFZgD7T1/51g==",
+      "path": "itext.bouncy-castle-adapter/9.3.0",
+      "hashPath": "itext.bouncy-castle-adapter.9.3.0.nupkg.sha512"
+    },
+    "itext.commons/9.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kSoAGkXjI0vASBREnT1rvhUae1xQX2jd/W5ot0pmaqeurzpVGP04u10Mk0DqZZBTDaF5p/g9KRFnqxhjfOE2hA==",
+      "path": "itext.commons/9.3.0",
+      "hashPath": "itext.commons.9.3.0.nupkg.sha512"
+    },
+    "iTextSharp/5.5.13.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/cvCNv8AJ+XuD99u4NfHSSxkBJKTdvP36wcfQF9V1Cjzi1ycyFSa4vJ64a3DhFVUTKVO60WF8OmAqngQDTHgYA==",
+      "path": "itextsharp/5.5.13.4",
+      "hashPath": "itextsharp.5.5.13.4.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Authentication.JwtBearer/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ty49uva5oIFa7nOkeL+6TGRU7DQohBaEGs+QcGoGSXq4d7MZnNueLte0HFa9WHvjZUDfJSQ1PVmWkFeIYS1w4Q==",
+      "path": "microsoft.aspnetcore.authentication.jwtbearer/8.0.18",
+      "hashPath": "microsoft.aspnetcore.authentication.jwtbearer.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Authorization/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZKCGwaoN0hJoWaE9WpvwsjgVkJNtDTP0Tp8T2/S4sR3KZr0KXdp1ROrAl+xJKBFd4acMQ7c6lU1YF/C6wfC+Cg==",
+      "path": "microsoft.aspnetcore.authorization/8.0.18",
+      "hashPath": "microsoft.aspnetcore.authorization.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HmSsFizBnFRqd5EstlR65LzY8oGsOKsKo3zNmFLgRYND0IESy5Hvb3DPklbqDjZdRDb0B11KlyOHPM8AgEjRJQ==",
+      "path": "microsoft.aspnetcore.components/8.0.18",
+      "hashPath": "microsoft.aspnetcore.components.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Authorization/8.0.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-K1OES99Yj+nMg6ulpXOY+iAK/0RUXEMtdjVzM26IixYKaXFwcKHzMljgv/sZoU3TgQNgp4FD4f38JrUZXUvEgA==",
+      "path": "microsoft.aspnetcore.components.authorization/8.0.11",
+      "hashPath": "microsoft.aspnetcore.components.authorization.8.0.11.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Forms/8.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-U83TX0obbdIh1DeIGCix62RILHRa4HC7h0fgEYrV9Gl8tz0wzv6AoYkU4PvnxXAqpYA2wPTMgNOuqt1X2XxCoQ==",
+      "path": "microsoft.aspnetcore.components.forms/8.0.14",
+      "hashPath": "microsoft.aspnetcore.components.forms.8.0.14.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Web/8.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-h/XSCAHmBywDF6San0FGPyXxK6PZh1g/xz4Ln9yeJNgSmKq5F1ehgVStDkJr4d6pWGr2RRkNxgGYMLRnULMnKw==",
+      "path": "microsoft.aspnetcore.components.web/8.0.14",
+      "hashPath": "microsoft.aspnetcore.components.web.8.0.14.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.WebAssembly/8.0.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rrvIBSuEmxSo9qn18QHarVE1azbTk6+HU8CgYCUiNmh+NcK7dz6FmkiX3TH+buE+X1I/735LacefMabr4spLRg==",
+      "path": "microsoft.aspnetcore.components.webassembly/8.0.11",
+      "hashPath": "microsoft.aspnetcore.components.webassembly.8.0.11.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Cryptography.Internal/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bqtqci1dqXewORUT4x9weBZ49KE2pHrV6B/bIzFapx/EN1HSc5tXNCEYoJSTpahYsWVsSjr2rOogIC1ZS+i5Qg==",
+      "path": "microsoft.aspnetcore.cryptography.internal/8.0.18",
+      "hashPath": "microsoft.aspnetcore.cryptography.internal.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Cryptography.KeyDerivation/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-l3RDgZtu9Akh/YFzpGkNWqnydxFDr+sxExtC12Tu+px9O61IinfpksWpDRbZVu1dtyQlzKOjVep/yxUT9LOw5g==",
+      "path": "microsoft.aspnetcore.cryptography.keyderivation/8.0.18",
+      "hashPath": "microsoft.aspnetcore.cryptography.keyderivation.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Metadata/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vuTpRfALl6MCvmbJAGy2DhJVh0Ai7k6/seYo5rxdfY/n/WPSzK2sO2fg3LKCU3tAUV/3TPuessU0xhCsDnORWw==",
+      "path": "microsoft.aspnetcore.metadata/8.0.18",
+      "hashPath": "microsoft.aspnetcore.metadata.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.Bcl.Cryptography/9.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zrNEcA9kZ+Oqe+ZALnnpS8NuUQDHMlsg8ni5C9Do36g+bgHWzvHqlJ5SOai7bySdiGjOOg3xtfWJO9NJBgAhsg==",
+      "path": "microsoft.bcl.cryptography/9.0.9",
+      "hashPath": "microsoft.bcl.cryptography.9.0.9.nupkg.sha512"
+    },
+    "Microsoft.DotNet.PlatformAbstractions/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Bl6KYfbFSIW3QIRHAp931iR5h01qHjKghdpAtncwbzNUs0+IUZ+XfwkIU0sQsR33ufGvi3u4dZMIYYFysjpHAA==",
+      "path": "microsoft.dotnet.platformabstractions/1.1.0",
+      "hashPath": "microsoft.dotnet.platformabstractions.1.1.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.AI.Abstractions/10.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ONGlIBht0ygEdKc0bCt9XWUiq19/460dAu7fCKzPM34OFJSMQIohEDTJwjCJ8vVp8znNakloc9xFF9+R/eDCYQ==",
+      "path": "microsoft.extensions.ai.abstractions/10.2.0",
+      "hashPath": "microsoft.extensions.ai.abstractions.10.2.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Abstractions/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lqvd7W3FGKUO1+ZoUEMaZ5XDJeWvjpy2/M/ptCGz3tXLD4HWVaSzjufsAsjemasBEg+2SxXVtYVvGt5r2nKDlg==",
+      "path": "microsoft.extensions.configuration.abstractions/9.0.0",
+      "hashPath": "microsoft.extensions.configuration.abstractions.9.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Binder/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RiScL99DcyngY9zJA2ROrri7Br8tn5N4hP4YNvGdTN/bvg1A3dwvDOxHnNZ3Im7x2SJ5i4LkX1uPiR/MfSFBLQ==",
+      "path": "microsoft.extensions.configuration.binder/9.0.0",
+      "hashPath": "microsoft.extensions.configuration.binder.9.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.FileExtensions/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EJzSNO9oaAXnTdtdNO6npPRsIIeZCBSNmdQ091VDO7fBiOtJAAeEq6dtrVXIi3ZyjC5XRSAtVvF8SzcneRHqKQ==",
+      "path": "microsoft.extensions.configuration.fileextensions/8.0.1",
+      "hashPath": "microsoft.extensions.configuration.fileextensions.8.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Json/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-L89DLNuimOghjV3tLx0ArFDwVEJD6+uGB3BMCMX01kaLzXkaXHb2021xOMl2QOxUxbdePKUZsUY7n2UUkycjRg==",
+      "path": "microsoft.extensions.configuration.json/8.0.1",
+      "hashPath": "microsoft.extensions.configuration.json.8.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BmANAnR5Xd4Oqw7yQ75xOAYODybZQRzdeNucg7kS5wWKd2PNnMdYtJ2Vciy0QLylRmv42DGl5+AFL9izA6F1Rw==",
+      "path": "microsoft.extensions.dependencyinjection/8.0.1",
+      "hashPath": "microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3iE7UF7MQkCv1cxzCahz+Y/guQbTqieyxyaWKhrRO91itI9cOKO76OHeQDahqG4MmW5umr3CcCvGmK92lWNlbg==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/8.0.2",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyModel/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-saxr2XzwgDU77LaQfYFXmddEDRUKHF4DaGMZkNB3qjdVSZlax3//dGJagJkKrGMIPNZs2jVFXITyCCR6UHJNdA==",
+      "path": "microsoft.extensions.dependencymodel/9.0.0",
+      "hashPath": "microsoft.extensions.dependencymodel.9.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Identity.Core/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5+UbhNoI7535QXWIe87PoFwaR9rnVPXc4vyYEd2TO8ZxDdmYJXDMWdDNLYCzdMx/oflRvpN/giL0ROTOWxHTbA==",
+      "path": "microsoft.extensions.identity.core/8.0.18",
+      "hashPath": "microsoft.extensions.identity.core.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4x+pzsQEbqxhNf1QYRr5TDkLP9UsLT3A6MdRKDDEgrW7h1ljiEPgTNhKYUhNCCAaVpQECVQ+onA91PTPnIp6Lw==",
+      "path": "microsoft.extensions.logging/8.0.1",
+      "hashPath": "microsoft.extensions.logging.8.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/8.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dL0QGToTxggRLMYY4ZYX5AMwBb+byQBd/5dMiZE07Nv73o6I5Are3C7eQTh7K2+A4ct0PVISSr7TZANbiNb2yQ==",
+      "path": "microsoft.extensions.logging.abstractions/8.0.3",
+      "hashPath": "microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options/8.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dWGKvhFybsaZpGmzkGCbNNwBD1rVlWzrZKANLW/CcbFJpCEceMCGzT7zZwHOGBCbwM0SzBuceMj5HN1LKV1QqA==",
+      "path": "microsoft.extensions.options/8.0.2",
+      "hashPath": "microsoft.extensions.options.8.0.2.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Primitives/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-N3qEBzmLMYiASUlKxxFIISP4AiwuPTHF5uCh+2CWSwwzAJiIYx0kBJsS30cp1nvhSySFAVi30jecD307jV+8Kg==",
+      "path": "microsoft.extensions.primitives/9.0.0",
+      "hashPath": "microsoft.extensions.primitives.9.0.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Abstractions/8.12.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JzWhET0VOCORyJbqDc1Wtdl8Q/l+I1MjFB0I/Jko+Ma691JZll8X6o9XwZtUce8FkqGuV4uY4/V1808XZOpDVg==",
+      "path": "microsoft.identitymodel.abstractions/8.12.1",
+      "hashPath": "microsoft.identitymodel.abstractions.8.12.1.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.JsonWebTokens/8.12.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-imi3xiRLzzKxN4m1aR9Z2X8GUmNsVH7GLA6AkwYStNnh3UzupFtHEEVk3GK1fCvnYdRbpnCGNYY6WQb9AfDAKg==",
+      "path": "microsoft.identitymodel.jsonwebtokens/8.12.1",
+      "hashPath": "microsoft.identitymodel.jsonwebtokens.8.12.1.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Logging/8.12.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-39HjVkU7Voe2jRLmORRB5PoTmta1ZPKzUZCc6ldlNlLzdx+um0+fAnvfk05LUQPrNxpvb5ZoqF00SrNvyO2Fzg==",
+      "path": "microsoft.identitymodel.logging/8.12.1",
+      "hashPath": "microsoft.identitymodel.logging.8.12.1.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Protocols/7.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SydLwMRFx6EHPWJ+N6+MVaoArN1Htt92b935O3RUWPY1yUF63zEjvd3lBu79eWdZUwedP8TN2I5V9T3nackvIQ==",
+      "path": "microsoft.identitymodel.protocols/7.1.2",
+      "hashPath": "microsoft.identitymodel.protocols.7.1.2.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Protocols.OpenIdConnect/7.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6lHQoLXhnMQ42mGrfDkzbIOR3rzKM1W1tgTeMPLgLCqwwGw0d96xFi/UiX/fYsu7d6cD5MJiL3+4HuI8VU+sVQ==",
+      "path": "microsoft.identitymodel.protocols.openidconnect/7.1.2",
+      "hashPath": "microsoft.identitymodel.protocols.openidconnect.7.1.2.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Tokens/8.12.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DzgPEABn3eZmIk4lhov0QPcoHkIbnAfgkyDPM7uGuWDHeockR9DdqNCD9Zy30hPfExu5VhbOXn9oPRi+tFUhEQ==",
+      "path": "microsoft.identitymodel.tokens/8.12.1",
+      "hashPath": "microsoft.identitymodel.tokens.8.12.1.nupkg.sha512"
+    },
+    "Microsoft.JSInterop/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5cRn6C2NAvxYc5jxWonC/4VvNd1MnrO/Ui4bLvw9GsGdk2pfRnaCuD1YIsEsQOO0ac0rCm/KBJbw2GRlQS2B6g==",
+      "path": "microsoft.jsinterop/8.0.18",
+      "hashPath": "microsoft.jsinterop.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.JSInterop.WebAssembly/8.0.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eB6YYFdA2DnmR8W1WO9of4hBSaRTsmxke7FVbHjzjhYu/1XgMZ9FZq6sY5OjE7rnkGN3XYHXXWB4T49Y8DAthA==",
+      "path": "microsoft.jsinterop.webassembly/8.0.11",
+      "hashPath": "microsoft.jsinterop.webassembly.8.0.11.nupkg.sha512"
+    },
+    "Newtonsoft.Json/13.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ==",
+      "path": "newtonsoft.json/13.0.3",
+      "hashPath": "newtonsoft.json.13.0.3.nupkg.sha512"
+    },
+    "Pipelines.Sockets.Unofficial/2.2.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zG2FApP5zxSx6OcdJQLbZDk2AVlN2BNQD6MorwIfV6gVj0RRxWPEp2LXAxqDGZqeNV1Zp0BNPcNaey/GXmTdvQ==",
+      "path": "pipelines.sockets.unofficial/2.2.8",
+      "hashPath": "pipelines.sockets.unofficial.2.2.8.nupkg.sha512"
+    },
+    "RBush.Signed/4.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aP5KQxL5RnFNGW1f0euYVBfCatkLw5iEzMRJcXKq8LWWP4Cp3+qoSq1tDDL2vvJ2rM0ychmVMa2VaEKLS6uX4w==",
+      "path": "rbush.signed/4.0.0",
+      "hashPath": "rbush.signed.4.0.0.nupkg.sha512"
+    },
+    "Serilog/4.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gmoWVOvKgbME8TYR+gwMf7osROiWAURterc6Rt2dQyX7wtjZYpqFiA/pY6ztjGQKKV62GGCyOcmtP1UKMHgSmA==",
+      "path": "serilog/4.2.0",
+      "hashPath": "serilog.4.2.0.nupkg.sha512"
+    },
+    "Serilog.AspNetCore/8.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Y5at41mc0OV982DEJslBKHd6uzcWO6POwR3QceJ6gtpMPxCzm4+FElGPF0RdaTD7MGsP6XXE05LMbSi0NO+sXg==",
+      "path": "serilog.aspnetcore/8.0.3",
+      "hashPath": "serilog.aspnetcore.8.0.3.nupkg.sha512"
+    },
+    "Serilog.Extensions.Hosting/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-db0OcbWeSCvYQkHWu6n0v40N4kKaTAXNjlM3BKvcbwvNzYphQFcBR+36eQ/7hMMwOkJvAyLC2a9/jNdUL5NjtQ==",
+      "path": "serilog.extensions.hosting/8.0.0",
+      "hashPath": "serilog.extensions.hosting.8.0.0.nupkg.sha512"
+    },
+    "Serilog.Extensions.Logging/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YEAMWu1UnWgf1c1KP85l1SgXGfiVo0Rz6x08pCiPOIBt2Qe18tcZLvdBUuV5o1QHvrs8FAry9wTIhgBRtjIlEg==",
+      "path": "serilog.extensions.logging/8.0.0",
+      "hashPath": "serilog.extensions.logging.8.0.0.nupkg.sha512"
+    },
+    "Serilog.Formatting.Compact/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ob6z3ikzFM3D1xalhFuBIK1IOWf+XrQq+H4KeH4VqBcPpNcmUgZlRQ2h3Q7wvthpdZBBoY86qZOI2LCXNaLlNA==",
+      "path": "serilog.formatting.compact/2.0.0",
+      "hashPath": "serilog.formatting.compact.2.0.0.nupkg.sha512"
+    },
+    "Serilog.Settings.Configuration/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4/Et4Cqwa+F88l5SeFeNZ4c4Z6dEAIKbu3MaQb2Zz9F/g27T5a3wvfMcmCOaAiACjfUb4A6wrlTVfyYUZk3RRQ==",
+      "path": "serilog.settings.configuration/9.0.0",
+      "hashPath": "serilog.settings.configuration.9.0.0.nupkg.sha512"
+    },
+    "Serilog.Sinks.Console/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fQGWqVMClCP2yEyTXPIinSr5c+CBGUvBybPxjAGcf7ctDhadFhrQw03Mv8rJ07/wR5PDfFjewf2LimvXCDzpbA==",
+      "path": "serilog.sinks.console/6.0.0",
+      "hashPath": "serilog.sinks.console.6.0.0.nupkg.sha512"
+    },
+    "Serilog.Sinks.Debug/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4BzXcdrgRX7wde9PmHuYd9U6YqycCC28hhpKonK7hx0wb19eiuRj16fPcPSVp0o/Y1ipJuNLYQ00R3q2Zs8FDA==",
+      "path": "serilog.sinks.debug/3.0.0",
+      "hashPath": "serilog.sinks.debug.3.0.0.nupkg.sha512"
+    },
+    "Serilog.Sinks.File/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lxjg89Y8gJMmFxVkbZ+qDgjl+T4yC5F7WSLTvA+5q0R04tfKVLRL/EHpYoJ/MEQd2EeCKDuylBIVnAYMotmh2A==",
+      "path": "serilog.sinks.file/6.0.0",
+      "hashPath": "serilog.sinks.file.6.0.0.nupkg.sha512"
+    },
+    "ServiceStack.Blazor/8.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g+KyuXbEgMQX/RzVXjamAYILYdkmtTtxv9CuWJYIK6Ly4cTp+stz/j34Zy8xl3jx7hYdjEHWpMy3+bmX928QWQ==",
+      "path": "servicestack.blazor/8.8.0",
+      "hashPath": "servicestack.blazor.8.8.0.nupkg.sha512"
+    },
+    "ServiceStack.Client/8.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DDo21GHzQdR5IUo6/410hUKcoHGKWz4qo11lLSKLsQO0gKE9RYTL12kE2Fmx5x35LbiEoLn4a6zjl51Faa9jQQ==",
+      "path": "servicestack.client/8.8.0",
+      "hashPath": "servicestack.client.8.8.0.nupkg.sha512"
+    },
+    "ServiceStack.Interfaces/8.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-s2riRv5pR5YmoKEcmxSjoZ6QQLNtAdveeG1j7C5ssBnPqUDjKboda5AnduN/UYvxdDoXwyQPwWgKP+1ZsQy7Tw==",
+      "path": "servicestack.interfaces/8.8.0",
+      "hashPath": "servicestack.interfaces.8.8.0.nupkg.sha512"
+    },
+    "ServiceStack.Text/8.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-r0C8wfCk3pAGSmzl4oVSjqbtEOPhhHYraH4KBAFWO7ixqKRkDzvRw86sTZ2FOaPUEhIvyfHY5gvTWJHo0C/agA==",
+      "path": "servicestack.text/8.8.0",
+      "hashPath": "servicestack.text.8.8.0.nupkg.sha512"
+    },
+    "SharpToken/2.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XDRyMwQk/I75B/lkSqq0OBFfqfb3WpAYlAojbywGCb/RgwCCc6fnm6WN+C8tQn9Y/5dHxVpOEoF/+eHpFzCQCw==",
+      "path": "sharptoken/2.0.4",
+      "hashPath": "sharptoken.2.0.4.nupkg.sha512"
+    },
+    "SixLabors.Fonts/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LFQsCZlV0xlUyXAOMUo5kkSl+8zAQXXbbdwWchtk0B4o7zotZhQsQOcJUELGHdfPfm/xDAsz6hONAuV25bJaAg==",
+      "path": "sixlabors.fonts/1.0.0",
+      "hashPath": "sixlabors.fonts.1.0.0.nupkg.sha512"
+    },
+    "SkiaSharp/3.119.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+Ru1BTSZQne3Vp+vbSb50Ke3Nlc3ZnItxx4+751J9WZ8YzLKAV/n+9DAo4zFTyeCI//ueT63c+VybmTTpYBEiw==",
+      "path": "skiasharp/3.119.1",
+      "hashPath": "skiasharp.3.119.1.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.macOS/3.119.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6hR3BdLhApjDxR1bFrJ7/lMydPfI01s3K+3WjIXFUlfC0MFCFCwRzv+JtzIkW9bDXs7XUVQS+6EVf0uzCasnGQ==",
+      "path": "skiasharp.nativeassets.macos/3.119.1",
+      "hashPath": "skiasharp.nativeassets.macos.3.119.1.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Win32/3.119.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8C4GSXVJqSr0y3Tyyv5jz6MJSTVUyYkMjeKrzK+VyZPGLo89MNoUEclVuYahzOCDdtbfXrd2HtxXfDuvoSXrUw==",
+      "path": "skiasharp.nativeassets.win32/3.119.1",
+      "hashPath": "skiasharp.nativeassets.win32.3.119.1.nupkg.sha512"
+    },
+    "StackExchange.Redis/2.9.32": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-j5Rjbf7gWz5izrn0UWQy9RlQY4cQDPkwJfVqATnVsOa/+zzJrps12LOgacMsDl/Vit2f01cDiDkG/Rst8v2iGw==",
+      "path": "stackexchange.redis/2.9.32",
+      "hashPath": "stackexchange.redis.2.9.32.nupkg.sha512"
+    },
+    "System.Formats.Asn1/9.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hnQCFWPAvZM45fFEExgbHTgq6GyfyQdHxyI+PvuzqI1G7KvBYcnNEPHbLJ+1jP+Ip69yBvvUOxaibmDInmOw2Q==",
+      "path": "system.formats.asn1/9.0.9",
+      "hashPath": "system.formats.asn1.9.0.9.nupkg.sha512"
+    },
+    "System.IdentityModel.Tokens.Jwt/8.12.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jlYdVOJrdeyD80ppEqKJ8BhJdrV3MjeA+seURdhC0DnD41GyUA9Ik+P7Sb571ufVVCYIx93GjeqVvY3QyQxZAA==",
+      "path": "system.identitymodel.tokens.jwt/8.12.1",
+      "hashPath": "system.identitymodel.tokens.jwt.8.12.1.nupkg.sha512"
+    },
+    "System.IO.Packaging/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KYkIOAvPexQOLDxPO2g0BVoWInnQhPpkFzRqvNrNrMhVT6kqhVr0zEb6KCHlptLFukxnZrjuMVAnxK7pOGUYrw==",
+      "path": "system.io.packaging/8.0.1",
+      "hashPath": "system.io.packaging.8.0.1.nupkg.sha512"
+    },
+    "System.IO.Pipelines/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EqMsn9r18ABvTDxrDce4OWDhBE3y+rR23ilG7Y3BudDKrDKrLG/hkD/JmeFZbctAPxSkCjyJ/Ddwbn/g7ufRJA==",
+      "path": "system.io.pipelines/10.0.2",
+      "hashPath": "system.io.pipelines.10.0.2.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Pkcs/9.0.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Y7/wY5lqrzJOu53yLFLPGaeKBcdWNw193udOFRB2joFDVpXLkmfPpfgks7dEIJYPIrW4k3onwR+4nQz6vIaaqA==",
+      "path": "system.security.cryptography.pkcs/9.0.9",
+      "hashPath": "system.security.cryptography.pkcs.9.0.9.nupkg.sha512"
+    },
+    "System.Text.Encodings.Web/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ro4cLT4qpRy64crfLAy3ekihtXckeXrD5eI6qb6NDSEVyHcHsmH7KgN4dbnIuiBmXIoaCslx4SynLYxag1SLSQ==",
+      "path": "system.text.encodings.web/10.0.2",
+      "hashPath": "system.text.encodings.web.10.0.2.nupkg.sha512"
+    },
+    "System.Text.Json/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zy8ey7I16G9neZ6uzxrnYwS7pidElzN8XarsBjGu7lE2m7afTKMEe18KbY3ZSmh/z/bR40oxjd6hlUcmOEaMHw==",
+      "path": "system.text.json/10.0.2",
+      "hashPath": "system.text.json.10.0.2.nupkg.sha512"
+    },
+    "Telerik.DataSource/4.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HF39t2mjfWIh1hNhJ3F4cu5qKf6IAtSz+q0eDkcu9iPTCw7gzpqahVYdk2tB5T0Mjd7qHGOuaOrvvhHorZl//g==",
+      "path": "telerik.datasource/4.0.0",
+      "hashPath": "telerik.datasource.4.0.0.nupkg.sha512"
+    },
+    "Telerik.Documents.AI.Core/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GhK7VwG7WEhqTQmnLzDL4P/x+C+TDYbo80rs4gy31LdgcSSsFvZAJcLNZ86XsXyS6X72Ix1mp32pywcCgDlpzQ==",
+      "path": "telerik.documents.ai.core/2026.2.519",
+      "hashPath": "telerik.documents.ai.core.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.AI.RAG/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ETwGcGS22nOhu/Va+LHwl5FyM+VfkrAIw4Jc4Ybf81T6nB7L2QhIvTUeWAB4OOSyU3QkyLj8R/cqtchkF7ep4g==",
+      "path": "telerik.documents.ai.rag/2026.2.519",
+      "hashPath": "telerik.documents.ai.rag.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.AIConnector/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sefz5RpkHaddUlPrvc0VrS6kcGlnpo6CHl3O6T3M3VBLyCilH/Mjy25SuihBiUOruxB3Y5IOmVi89mdmh3i+Nw==",
+      "path": "telerik.documents.aiconnector/2026.2.519",
+      "hashPath": "telerik.documents.aiconnector.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.CMapUtils/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7H9FKqBvsL+Nw2gm+4GY+J06BzUHu5KammXyOu1gckWow71jIFUXu973h7Ex1/xfjWkROhYr0SNdCKENm5MHjg==",
+      "path": "telerik.documents.cmaputils/2026.2.519",
+      "hashPath": "telerik.documents.cmaputils.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Core/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-P+uEXmYxAtnmSIFpoacn0RB2cijggGCSyCWfeTqsM9sl3h7ZuKFNfyl0MVs1aTl9Cnk/6WrHCCMwmmNfogpI0g==",
+      "path": "telerik.documents.core/2026.2.519",
+      "hashPath": "telerik.documents.core.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.DrawingML/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-M96m1r2MYYLAhbxJDkc40SGy1EW+tCmjnFGQc5hlspz1ENBgcEqynFM3JgsA6lSD40E9RxZij1RLo08iXxhJMQ==",
+      "path": "telerik.documents.drawingml/2026.2.519",
+      "hashPath": "telerik.documents.drawingml.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Fixed/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-y4KUfOqZzpp7HpX0jy+qc7tI34FtXvhh6cQPxPdi383UgJ5t2iPKzyH1MEdWl2QD/ZmUGFP7bCmoxwOyvdcwOA==",
+      "path": "telerik.documents.fixed/2026.2.519",
+      "hashPath": "telerik.documents.fixed.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Fixed.FormatProviders.Image.Skia/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-i63HIBDv7aOS+tEyTZcBUzAFky4SEewmvhdgXZXk9AEcWckeBvKQe2UVniTDlEl8nA1EYjHmo/4QeuQ8W8qvlQ==",
+      "path": "telerik.documents.fixed.formatproviders.image.skia/2026.2.519",
+      "hashPath": "telerik.documents.fixed.formatproviders.image.skia.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Fixed.FormatProviders.Ocr/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nEH4VTpyZ5GpHcIq315GGs1P/2Ocn7NolpooCxgPwVVVCRzr1HxhusZJITkR/6gF2UwhYkGCpMB7t8Kx0pAm9Q==",
+      "path": "telerik.documents.fixed.formatproviders.ocr/2026.2.519",
+      "hashPath": "telerik.documents.fixed.formatproviders.ocr.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Flow/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DaAE6adFKvDVZQytDlyj/4M9/7A/KhJe4TXFasu1NuLOV1rHF4agRWazjncPJ1kLx+r8Fi90YN2tdE9GBTzqkg==",
+      "path": "telerik.documents.flow/2026.2.519",
+      "hashPath": "telerik.documents.flow.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Flow.FormatProviders.Doc/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-m8Z1pMfnB7nKXSkUM5if6o/RRwnCB+tf7iUbfD0bTr7iX6rRkCFGtPvfztiUyO6aa7am2ZYzTg0XfSvs6/OLTw==",
+      "path": "telerik.documents.flow.formatproviders.doc/2026.2.519",
+      "hashPath": "telerik.documents.flow.formatproviders.doc.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Flow.FormatProviders.Pdf/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JYMhrqkiSvdN/vDMj1BE2m9F02726YwlpcFptNFZ+tuw5veuIONkZJi4Yqyog0HA+q2kOPMkn6WPaWilwS4WBQ==",
+      "path": "telerik.documents.flow.formatproviders.pdf/2026.2.519",
+      "hashPath": "telerik.documents.flow.formatproviders.pdf.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.ImageUtils/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-75n5y5gXOA79gUtSPeLPy2zSC5r/zLYlc7aaApVsyGwmQsLBcDP8Matro8uut6ullsKtMitpfVru1CM3sw08pg==",
+      "path": "telerik.documents.imageutils/2026.2.519",
+      "hashPath": "telerik.documents.imageutils.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Spreadsheet/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g+IAekFP3vBpgvZywcc+XCeiO0IGGDOiOMBJt3IAH0Lz92pdyS7fIsl9FtoRqXE/0VVbVntQOkeSwro6wp7Irg==",
+      "path": "telerik.documents.spreadsheet/2026.2.519",
+      "hashPath": "telerik.documents.spreadsheet.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Spreadsheet.FormatProviders.OpenXml/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NFXIFP5qmid8E4iezrTqPKybOwVH0qlbPE4uZUZCQ29aufvUVzYAExM9xn5rxDoBn29RZoo9MJx1epnQ8j3UNA==",
+      "path": "telerik.documents.spreadsheet.formatproviders.openxml/2026.2.519",
+      "hashPath": "telerik.documents.spreadsheet.formatproviders.openxml.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Spreadsheet.FormatProviders.Pdf/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4beQseWdKnLsUsXotVzHqQQWkyeNZaz+bhT6nYOll/762WMm6dk81jfGwsd3BhlpUQe6zUXbGMIv3/5CqXF71A==",
+      "path": "telerik.documents.spreadsheet.formatproviders.pdf/2026.2.519",
+      "hashPath": "telerik.documents.spreadsheet.formatproviders.pdf.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.Spreadsheet.FormatProviders.Xls/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mwvywJ8veLkvI+L+Kvg8hRvhR/j59a1gxKoGWKBZ0/B1ZwoLrxejrOsgrqRKrqiwaXO7zKcwqihyu9VKSTA9/A==",
+      "path": "telerik.documents.spreadsheet.formatproviders.xls/2026.2.519",
+      "hashPath": "telerik.documents.spreadsheet.formatproviders.xls.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.SpreadsheetStreaming/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-70jGvkdUi2Q8LamGsy2gKoNdvhj0tIxx/zz4WN4DV3n7AeLdVHGbmDKu+2M5m/e91yZuCZIOjvl2xw+Ng1AG0w==",
+      "path": "telerik.documents.spreadsheetstreaming/2026.2.519",
+      "hashPath": "telerik.documents.spreadsheetstreaming.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.Documents.TesseractOcr/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hj841v8F0VUztD2kQcqM2RKTUHGAOO3L07W8+Y9Gxe8SIeepN/qf2KhMJh3XQuAKZDCBAR96w+OPEtzvxswIWA==",
+      "path": "telerik.documents.tesseractocr/2026.2.519",
+      "hashPath": "telerik.documents.tesseractocr.2026.2.519.nupkg.sha512"
+    },
+    "Telerik.FontIcons/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-X0CgjF7Wuc1gfyJDI7cALJHRDHkyv5AzOyhGrTHIyw4FPfIl0Z8Je9bi8dwCu5gx1TW5ByfnFNVU0PZ2tt1Tng==",
+      "path": "telerik.fonticons/4.3.0",
+      "hashPath": "telerik.fonticons.4.3.0.nupkg.sha512"
+    },
+    "Telerik.Licensing/1.8.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+LEIcXj33e2eyzxAErLejUFI2OuKOCFt4GyGfusf+EH7/YITmBU0381eJVwKyF3ZGux9OSzzmu1oaUPG/NYhLQ==",
+      "path": "telerik.licensing/1.8.2",
+      "hashPath": "telerik.licensing.1.8.2.nupkg.sha512"
+    },
+    "Telerik.Pivot.Core/0.1.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ysyYYFq+mRKhW3QXeLgaz2L2eGXUFa53HFVaRX0zlI9tOcBr1Tub4GcOVIC/1SlvVaL++lYUCLiNjNPBqCollg==",
+      "path": "telerik.pivot.core/0.1.4",
+      "hashPath": "telerik.pivot.core.0.1.4.nupkg.sha512"
+    },
+    "Telerik.Pivot.DataProviders.Xmla/0.1.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RRajOR2OaDLCkMrqm32wG3xsNj2zB0VmHSr7rjctcL9srvELbiSOofTEsSyXQFck+vek3xWmWQjJupvalfvcvw==",
+      "path": "telerik.pivot.dataproviders.xmla/0.1.4",
+      "hashPath": "telerik.pivot.dataproviders.xmla.0.1.4.nupkg.sha512"
+    },
+    "Telerik.Recurrence/0.2.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BsXTJ9oL4r7lrLstsM+E64Tza02KbhThPkD0aednxbgS1NdrnJHP4YJqH7fxRZ2m30t63VaT6k9jbZIz/f2ESA==",
+      "path": "telerik.recurrence/0.2.5",
+      "hashPath": "telerik.recurrence.0.2.5.nupkg.sha512"
+    },
+    "Telerik.SvgIcons/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HTNvouqTE0mRgP1br0Dz4bf/tyQVDPQtvp5Rgel05DgVJFyowiU+SNHhEIUm2id33shqTtVIUjTqidg+85EkTw==",
+      "path": "telerik.svgicons/4.3.0",
+      "hashPath": "telerik.svgicons.4.3.0.nupkg.sha512"
+    },
+    "Telerik.UI.for.Blazor/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ws0lHe8HlVqPza93A4BFTvHPDwdt17YXhi9YT39FJJtYdzkrmLg+JB8wzxeF1FtE3TaC7MIz4ybJIvg7+ulXrw==",
+      "path": "telerik.ui.for.blazor/9.0.0",
+      "hashPath": "telerik.ui.for.blazor.9.0.0.nupkg.sha512"
+    },
+    "Telerik.Zip/2026.2.519": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pstp7PNM0Dt6mhST9KyzCoakAvrLxzXOrKDVXMDvSm2WrKfcxhGcN3/G1h3Wv1m+zpCpyMnzruGTtYxw+o6Xog==",
+      "path": "telerik.zip/2026.2.519",
+      "hashPath": "telerik.zip.2026.2.519.nupkg.sha512"
+    },
+    "PaymentHub.Common.Library/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PaymentHub.Common.Library.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PaymentHub.Common.Library.Rtgs/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PaymentHub.Common.Library.Rtgs.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PaymentHub.Common.Microservice.Rtgs.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PaymentHub.Common.Web.Ui.Base/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PaymentHub.Common.Web.Ui.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PaymentHub.Common.Web.Ui.Rtgs.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PaymentHub.Common.Web.Ui.Rtgs.Service/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PaymentHub.Common.Web.Ui.Service/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PaymentHub.Common.Web.Ui.Utility/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SwiftNet/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
